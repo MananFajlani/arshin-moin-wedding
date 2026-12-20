@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arshin &amp; Moin</title>
-<meta name="description" content="You are invited to the engagement ceremony of Arshin Isani and Moin Fajlani.">
-<meta property="og:title" content="Arshin &amp; Moin · Engagement Invitation">
-<meta property="og:description" content="With the blessings of Allah, Arshin Isani and Moin Fajlani invite you to celebrate their engagement on Saturday, 9 January 2027.">
+<title>Moin &amp; Arshin</title>
+<meta name="description" content="You are invited to the engagement ceremony of Moin Fajlani and Arshin Isani.">
+<meta property="og:title" content="Moin &amp; Arshin · Engagement Invitation">
+<meta property="og:description" content="With the blessings of Allah, Moin Fajlani and Arshin Isani invite you to celebrate their engagement on Saturday, 9 January 2027.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=EB+Garamond:ital,wght@0,400;0,500;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
@@ -143,8 +143,8 @@ h1 span{display:block}
 .sc .shine{z-index:4;pointer-events:none;mix-blend-mode:overlay;background:linear-gradient(110deg,transparent 40%,rgba(255,255,255,.85) 50%,transparent 60%) 0 0/200% 100%;animation:sweep 1.5s ease-in-out forwards}
 .sc .shine[hidden]{display:none}
 .sdate{position:absolute;top:0;right:0;bottom:0;left:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;padding-top:10%;color:var(--wine);user-select:none;-webkit-user-select:none}
-.js .sdate{opacity:0;transform:scale(.92);transition:opacity 1s ease-out,transform 1s cubic-bezier(.2,1.4,.4,1)}
-.js .sc.open .sdate{opacity:1;transform:none}
+.sc.open .sdate{animation:pop .9s cubic-bezier(.2,1.4,.4,1)}
+@keyframes pop{40%{transform:scale(1.08)}100%{transform:none}}
 .sdate small{font:italic 500 20px var(--disp);color:var(--soft)}
 .sdate b{font:600 84px/1 var(--disp)}
 .sdate em{font:52px/1.1 var(--script);font-style:normal}
@@ -296,7 +296,7 @@ h1 span{display:block}
   </svg>
   <p class="gbis" lang="ar" dir="rtl">بِسْمِ ٱللَّٰهِ ٱلرَّحْمَٰنِ ٱلرَّحِيمِ</p>
   <button class="mihrab" id="open" type="button" aria-label="Open the invitation">
-    <span class="inside" aria-hidden="true"><small>The Engagement of</small><b>Arshin<br>&amp; Moin</b></span>
+    <span class="inside" aria-hidden="true"><small>The Engagement of</small><b>Moin<br>&amp; Arshin</b></span>
     <span class="doors" aria-hidden="true"><span class="door l"></span><span class="door r"></span></span>
     <svg class="frame" viewBox="0 0 300 440" aria-hidden="true">
       <path fill-rule="evenodd" fill="url(#goldg)" d="M14 426V192.8C14 136.6 82 124.5 117.4 88.3C136.4 68.2 147.3 48.1 150 24C152.7 48.1 163.6 68.2 182.6 88.3C218 124.5 286 136.6 286 192.8V426ZM36 413.6V204.3C36 153.8 93 143 122.6 110.5C138.6 92.5 147.7 74.4 150 52.8C152.3 74.4 161.4 92.5 177.4 110.5C207 143 264 153.8 264 204.3V413.6Z"/>
@@ -307,7 +307,7 @@ h1 span{display:block}
       <rect x="4" y="424" width="292" height="12" rx="3" fill="url(#goldg)"/>
     </svg>
     <span class="sglow" aria-hidden="true"></span>
-    <span class="seal" aria-hidden="true">AM</span>
+    <span class="seal" aria-hidden="true">MA</span>
   </button>
   <p class="hint">Tap the doors to open</p>
 </div>
@@ -335,9 +335,9 @@ h1 span{display:block}
         <p class="trans">In the name of Allah, the Most Gracious, the Most Merciful</p>
         <p class="invite">With the blessings of Allah and the love of our families, we joyfully invite you to the engagement ceremony of</p>
         <h1 id="top" tabindex="-1">
-          <span class="name">Arshin Isani</span>
-          <span class="amp">&amp;</span>
           <span class="name">Moin Fajlani</span>
+          <span class="amp">&amp;</span>
+          <span class="name">Arshin Isani</span>
         </h1>
         <svg class="orn" viewBox="0 0 150 14" aria-hidden="true"><path d="M0 7H58M92 7H150" stroke="#c8a04e"/><path d="M75 1l6 6-6 6-6-6Z" fill="#c8a04e"/><circle cx="63" cy="7" r="2" fill="#c8a04e"/><circle cx="87" cy="7" r="2" fill="#c8a04e"/></svg>
         <p class="when">Saturday, 9 January 2027</p>
@@ -417,14 +417,14 @@ h1 span{display:block}
           <div class="evd"><b>7:00</b><span>pm</span></div>
           <div class="evb">
             <h3>Welcome</h3>
-            <p>Guests arrive and are welcomed by the Isani and Fajlani families.</p>
+            <p>Guests arrive and are welcomed by the Fajlani and Isani families.</p>
           </div>
         </li>
         <li class="evc main">
           <div class="evd"><b>7:45</b><span>pm</span></div>
           <div class="evb">
             <h3>Ring ceremony</h3>
-            <p>Arshin and Moin exchange rings, with duas and blessings from both families.</p>
+            <p>Moin and Arshin exchange rings, with duas and blessings from both families.</p>
           </div>
         </li>
         <li class="evc">
@@ -449,9 +449,9 @@ h1 span{display:block}
   <section class="ivory band" id="family">
     <div class="head"><h2 class="rv">With the blessings of</h2></div>
     <div class="fam rv">
-      <div><p class="role">The bride-to-be’s family</p><p class="fname">Mr. &amp; Mrs. Isani</p></div>
-      <svg class="rings" viewBox="0 0 120 72" aria-hidden="true"><use href="#ringsym"/></svg>
       <div><p class="role">The groom-to-be’s family</p><p class="fname">Mr. &amp; Mrs. Fajlani</p></div>
+      <svg class="rings" viewBox="0 0 120 72" aria-hidden="true"><use href="#ringsym"/></svg>
+      <div><p class="role">The bride-to-be’s family</p><p class="fname">Mr. &amp; Mrs. Isani</p></div>
     </div>
     <p class="famline rv">Together with all our relatives and friends, we await your gracious presence.</p>
   </section>
@@ -462,8 +462,8 @@ h1 span{display:block}
     <p class="dua rv">Rabbanā hab lanā min azwājinā wa dhurriyyātinā qurrata aʿyun</p>
     <p class="duaen rv">“Our Lord, grant us from among our spouses and offspring comfort to our eyes.”</p>
     <p class="ref rv">Surah Al-Furqan, 25:74</p>
-    <p class="sign rv">Arshin &amp; Moin</p>
-    <p class="foot rv">With love and duas, the Isani and Fajlani families</p>
+    <p class="sign rv">Moin &amp; Arshin</p>
+    <p class="foot rv">With love and duas, the Fajlani and Isani families</p>
   </section>
 </main>
 
@@ -605,7 +605,7 @@ h1 span{display:block}
     fx.fillStyle = 'rgba(91,16,35,.78)';
     fx.textAlign = 'center';
     fx.font = '40px "Pinyon Script", cursive';
-    fx.fillText('A & M', r.width / 2, r.height * 0.44);
+    fx.fillText('M & A', r.width / 2, r.height * 0.44);
     fx.font = 'italic 600 21px "Cormorant Garamond", Georgia, serif';
     fx.fillText('Scratch here', r.width / 2, r.height * 0.82);
   };
@@ -647,21 +647,34 @@ h1 span{display:block}
   const pos = e => { const r = foil.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
   const scratch = (a, b) => {
     fx.globalCompositeOperation = 'destination-out';
-    fx.lineWidth = 40; fx.lineCap = 'round'; fx.lineJoin = 'round';
+    fx.strokeStyle = '#000'; fx.fillStyle = '#000';
+    fx.lineWidth = 44; fx.lineCap = 'round'; fx.lineJoin = 'round';
     fx.beginPath(); fx.moveTo(a[0], a[1]); fx.lineTo(b[0], b[1]); fx.stroke();
+    fx.beginPath(); fx.arc(b[0], b[1], 22, 0, Math.PI * 2); fx.fill();
   };
   const check = () => {
     if (revealed || !foil.width) return;
     const d = fx.getImageData(0, 0, foil.width, foil.height).data;
     let clear = 0, tot = 0;
     for (let i = 3; i < d.length; i += 4 * 37) { tot++; if (d[i] < 40) clear++; }
-    if (clear / tot > 0.5) reveal();
+    if (clear / tot > 0.45) reveal();
   };
-  foil.addEventListener('pointerdown', e => { if (revealed) return; down = true; touched = true; swipe.hidden = true; foil.setPointerCapture(e.pointerId); last = pos(e); scratch(last, last); });
-  foil.addEventListener('pointermove', e => { if (!down) return; const p = pos(e); scratch(last, p); last = p; moves++; if (moves % 10 === 0) check(); });
+  const start = e => { if (revealed) return; down = true; touched = true; swipe.hidden = true; last = pos(e); scratch(last, last); };
+  const move = e => { if (!down) return; const p = pos(e); scratch(last, p); last = p; moves++; if (moves % 6 === 0) check(); };
   const up = () => { if (down) { down = false; check(); } };
-  foil.addEventListener('pointerup', up);
-  foil.addEventListener('pointercancel', up);
+  if (window.PointerEvent) {
+    foil.addEventListener('pointerdown', e => { e.preventDefault(); try { foil.setPointerCapture(e.pointerId); } catch (_) {} start(e); });
+    foil.addEventListener('pointermove', move);
+    foil.addEventListener('pointerup', up);
+    foil.addEventListener('pointercancel', up);
+  } else {
+    foil.addEventListener('touchstart', e => { e.preventDefault(); start(e.touches[0]); }, { passive: false });
+    foil.addEventListener('touchmove', e => { e.preventDefault(); move(e.touches[0]); }, { passive: false });
+    foil.addEventListener('touchend', up);
+    foil.addEventListener('mousedown', start);
+    window.addEventListener('mousemove', move);
+    window.addEventListener('mouseup', up);
+  }
   $('scbtn').addEventListener('click', reveal);
   paintFoil();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(paintFoil);
