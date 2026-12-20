@@ -36,10 +36,8 @@ h2{font:500 clamp(36px,5vw,50px)/1.05 var(--disp);letter-spacing:-.01em;margin:0
 .velvet .head p{color:#ecdccb}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:46px;padding:10px 24px;border-radius:999px;border:1px solid var(--wine);color:var(--wine);background:none;text-decoration:none;font:600 17px/1.2 var(--disp);cursor:pointer;transition:background .2s,color .2s}
 .btn:hover{background:var(--wine);color:var(--ivory)}
-.btn.solid{background:var(--wine);color:var(--ivory)}
-.btn.solid:hover{background:var(--deep)}
 .btn svg{width:18px;height:18px;flex:none}
-.btn:focus-visible,.mihrab:focus-visible,.music:focus-visible,.step button:focus-visible,.textbtn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+.btn:focus-visible,.mihrab:focus-visible,.music:focus-visible,.textbtn:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
 .orn{display:block;width:150px;height:14px;margin:22px auto 16px}
 .nw{white-space:nowrap}
 
@@ -207,46 +205,6 @@ h1 span{display:block}
 .venue h3{font:400 clamp(36px,5vw,44px)/1.1 var(--script);color:var(--wine);margin:4px 0 8px}
 .venue p{margin:0 0 20px}
 
-/* dress code */
-.sw{display:flex;flex-wrap:wrap;justify-content:center;gap:clamp(14px,3vw,28px);list-style:none;margin:0 auto 36px;padding:0}
-.sw li{display:grid;justify-items:center;gap:8px;font:italic 500 16px var(--disp);color:var(--soft)}
-.sw i{width:58px;height:58px;border-radius:50%;background:var(--c);box-shadow:0 0 0 1px rgba(155,118,48,.5),0 0 0 5px var(--ivory),0 0 0 6px rgba(200,160,78,.5)}
-.wear{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(16px,3vw,32px);max-width:820px;margin:0 auto}
-.wear div{padding:26px clamp(18px,3vw,30px);text-align:center;background:var(--paper);border:1px solid rgba(200,160,78,.7);border-radius:50% 50% 14px 14px/40px 40px 14px 14px}
-.wear h3{font:400 40px/1.1 var(--script);color:var(--wine);margin:0 0 6px}
-.wear p{margin:0}
-
-/* rsvp */
-.rsvp{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center;max-width:1080px;margin:0 auto}
-.rsvp .intro h2{color:var(--gold-lt)}
-.rsvp .intro p{color:#ecdccb;max-width:40ch}
-.rsvp .by{font:italic 500 21px var(--disp);color:var(--gold-lt)}
-.thanks{margin-top:22px;padding:18px 20px;border:1px solid var(--gold);border-radius:14px;background:rgba(61,9,21,.5)}
-.thanks[hidden]{display:none}
-.thanks b{display:block;font:400 40px/1.1 var(--script);color:var(--gold-lt)}
-.thanks p{margin:4px 0 0}
-form{position:relative;background:var(--ivory);color:var(--ink);padding:86px clamp(20px,5vw,40px) 30px;border-radius:50% 50% 12px 12px/96px 96px 12px 12px;border:1px solid var(--gold)}
-form .seal{top:0;margin-top:-37px}
-form .tt{font:clamp(40px,5vw,48px)/1 var(--script);color:var(--wine);text-align:center;margin:-28px 0 20px}
-label,legend{display:block;font:600 17px/1.3 var(--disp);margin:0 0 7px;padding:0}
-fieldset{border:0;padding:0;margin:0 0 18px}
-.field{margin-bottom:18px}
-input[type=text],textarea{width:100%;font:16px/1.4 var(--text);padding:12px 14px;border:1px solid var(--line);border-radius:8px;background:var(--paper);color:var(--ink)}
-textarea{min-height:84px;resize:vertical}
-input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline-offset:1px;border-color:var(--gold)}
-.choice{display:grid;grid-template-columns:repeat(auto-fit,minmax(118px,1fr));gap:10px}
-.choice label{display:flex;align-items:center;gap:10px;min-height:48px;margin:0;padding:10px 14px;border:1px solid var(--line);border-radius:10px;background:var(--paper);font:500 16px/1.25 var(--text);cursor:pointer}
-.choice input{accent-color:var(--wine);width:18px;height:18px;margin:0;flex:none}
-.choice label:has(input:checked){border-color:var(--wine);background:#f2e3cf}
-.choice label:has(input:focus-visible){outline:2px solid var(--gold);outline-offset:2px}
-.step{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px;background:var(--paper)}
-.step button{width:46px;height:46px;border:0;border-radius:50%;background:none;font:600 24px/1 var(--disp);color:var(--wine);cursor:pointer}
-.step input{width:52px;border:0;background:none;text-align:center;font:600 21px var(--disp);color:var(--ink);-moz-appearance:textfield;appearance:textfield}
-.step input::-webkit-inner-spin-button,.step input::-webkit-outer-spin-button{-webkit-appearance:none;margin:0}
-.err{color:#a3122a;font-size:15px;margin:6px 0 0}
-.send{width:100%;margin-top:4px}
-.fine{font-size:14px;color:var(--soft);text-align:center;margin:12px 0 0}
-
 /* family */
 .fam{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:clamp(16px,4vw,48px);max-width:820px;margin:0 auto;text-align:center}
 .fam .role{font:italic 500 18px var(--disp);color:var(--soft);margin:0}
@@ -277,10 +235,8 @@ input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline
 
 @media(max-width:1000px){.lan.l2,.lan.r2{display:none}}
 @media(max-width:820px){.lan{display:none}}
-@media(max-width:800px){.rsvp{grid-template-columns:minmax(0,1fr)}.rsvp .intro{text-align:center}.rsvp .intro p{margin-inline:auto}}
-@media(max-width:600px){.wear{grid-template-columns:minmax(0,1fr)}.fam{grid-template-columns:minmax(0,1fr)}.fam .rings{margin:0 auto}}
+@media(max-width:600px){.fam{grid-template-columns:minmax(0,1fr)}.fam .rings{margin:0 auto}}
 @media(max-width:560px){.chain{padding-left:52px}.cline,.clit{left:20px}.clamp{left:21px;width:34px;margin-left:-17px}.evc{grid-template-columns:minmax(0,1fr);gap:12px;border-radius:50% 50% 14px 14px/34px 34px 14px 14px}.evc::before{left:-40px}.evd{display:flex;align-items:baseline;justify-content:center;gap:10px;flex-wrap:wrap;border-right:0;border-bottom:1px solid rgba(200,160,78,.55);padding:0 0 12px}.evd span{display:inline}.evb{text-align:center}}
-@media(max-width:420px){.sw{gap:12px}.sw i{width:48px;height:48px}}
 @media(max-width:400px){.smalls{gap:8px}.smalls div{min-width:76px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.lan,.chand,.chand .fl,.sglow,.hint,.sc,.rosette,.scrollcue svg,.swipe{animation:none}.gate,.gate *{transition-duration:.01s!important;transition-delay:0s!important}.js .rv{transform:none}}
 </style>
@@ -486,78 +442,6 @@ input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline
       <h3>Rosewood Banquet Hall</h3>
       <p>Saturday, 9 January 2027<br>7:00 pm onwards</p>
       <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Rosewood+Banquet+Hall" target="_blank" rel="noopener"><svg aria-hidden="true"><use href="#pin"/></svg>Get directions</a>
-    </div>
-  </section>
-
-  <!-- Dress code -->
-  <section class="ivory band" id="dress">
-    <div class="head">
-      <h2 class="rv">What to wear</h2>
-      <p class="rv">Festive traditional wear, in colours drawn from the evening</p>
-    </div>
-    <ul class="sw rv">
-      <li><i style="--c:#5b1023"></i>Wine</li>
-      <li><i style="--c:#b8475c"></i>Rose</li>
-      <li><i style="--c:#efc9c4"></i>Blush</li>
-      <li><i style="--c:#f8f1e4"></i>Ivory</li>
-      <li><i style="--c:#c8a04e"></i>Gold</li>
-    </ul>
-    <div class="wear">
-      <div class="rv"><h3>Ladies</h3><p>Shararas, anarkalis or lehengas in jewel tones and soft pastels.</p></div>
-      <div class="rv"><h3>Gentlemen</h3><p>Sherwanis, kurta pajamas or tailored suits in deep or neutral shades.</p></div>
-    </div>
-  </section>
-
-  <!-- RSVP -->
-  <section class="velvet band" id="rsvp">
-    <div class="bokeh" data-n="10" aria-hidden="true"></div>
-    <div class="rsvp">
-      <div class="intro rv">
-        <h2>Will you join us?</h2>
-        <p>Your presence and your duas would mean the world to us and to our families.</p>
-        <p class="by">Kindly reply by 4 January 2027</p>
-        <p>Fill in the card and press send. Your reply opens in WhatsApp, ready to go.</p>
-        <div class="thanks" id="thanks" hidden role="status">
-          <b>Shukriya!</b>
-          <p>Your reply is waiting in WhatsApp. Just press send there.</p>
-        </div>
-      </div>
-      <!-- data-wa: WhatsApp number to receive RSVPs, with country code and no + (e.g. 919876543210). Leave empty to let guests pick the contact. -->
-      <form id="rsvp-form" class="rv" data-wa="" novalidate>
-        <span class="seal" aria-hidden="true">AM</span>
-        <p class="tt">RSVP</p>
-        <div class="field">
-          <label for="r-name">Your name</label>
-          <input type="text" id="r-name" autocomplete="name" placeholder="Full name">
-          <p class="err" id="r-err" hidden>Please add your name so we know who is coming.</p>
-        </div>
-        <fieldset>
-          <legend>Will you attend?</legend>
-          <div class="choice">
-            <label><input type="radio" name="att" value="yes" checked>Joyfully accept</label>
-            <label><input type="radio" name="att" value="no">Regretfully decline</label>
-          </div>
-        </fieldset>
-        <div id="if-yes">
-          <div class="field">
-            <label for="r-guests">Number of guests, including you</label>
-            <div class="step">
-              <button type="button" data-d="-1" aria-label="One fewer guest">−</button>
-              <input type="number" id="r-guests" value="1" min="1" max="10" inputmode="numeric">
-              <button type="button" data-d="1" aria-label="One more guest">+</button>
-            </div>
-          </div>
-        </div>
-        <div class="field">
-          <label for="r-msg">A message or dua for the couple</label>
-          <textarea id="r-msg" placeholder="Optional"></textarea>
-        </div>
-        <a class="btn solid send" id="send" href="https://wa.me/" target="_blank" rel="noopener">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.4a.5.5 0 0 0 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.7-1.2 2.2 2.2 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></svg>
-          Send RSVP on WhatsApp
-        </a>
-        <p class="fine">Nothing is sent until you press send in WhatsApp.</p>
-      </form>
     </div>
   </section>
 
@@ -803,35 +687,6 @@ input:focus-visible,textarea:focus-visible{outline:2px solid var(--gold);outline
   window.addEventListener('resize', queue);
   upd();
 
-  /* rsvp to WhatsApp */
-  const form = $('rsvp-form');
-  const wa = (form.dataset.wa || '').replace(/\D/g, '');
-  const send = $('send');
-  const nameI = $('r-name');
-  const err = $('r-err');
-  const guests = $('r-guests');
-  const clampG = v => Math.min(10, Math.max(1, parseInt(v, 10) || 1));
-  const build = () => {
-    const yes = form.querySelector('input[name="att"]:checked').value === 'yes';
-    $('if-yes').hidden = !yes;
-    const lines = ['Assalamu alaikum! RSVP for the engagement of Arshin & Moin', '', 'Name: ' + (nameI.value.trim() || '-'), 'Attending: ' + (yes ? "Yes, insha'Allah" : 'Sorry, I cannot make it')];
-    if (yes) lines.push('Guests: ' + clampG(guests.value));
-    const msg = $('r-msg').value.trim();
-    if (msg) lines.push('Message: ' + msg);
-    send.href = 'https://wa.me/' + wa + '?text=' + encodeURIComponent(lines.join('\n'));
-  };
-  form.querySelectorAll('.step button').forEach(b => b.addEventListener('click', () => { guests.value = clampG(Number(guests.value) + Number(b.dataset.d)); build(); }));
-  guests.addEventListener('blur', () => { guests.value = clampG(guests.value); build(); });
-  form.addEventListener('input', build);
-  form.addEventListener('change', build);
-  nameI.addEventListener('input', () => { if (nameI.value.trim()) err.hidden = true; });
-  send.addEventListener('click', e => {
-    if (!nameI.value.trim()) { e.preventDefault(); err.hidden = false; nameI.focus(); return; }
-    $('thanks').hidden = false;
-    burst(16);
-  });
-  form.addEventListener('submit', e => { e.preventDefault(); send.click(); });
-  build();
 }
 </script>
 </body>
